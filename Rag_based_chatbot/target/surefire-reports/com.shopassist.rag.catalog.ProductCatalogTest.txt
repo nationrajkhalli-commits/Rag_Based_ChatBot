@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.shopassist.rag.catalog.ProductCatalogTest
--------------------------------------------------------------------------------
-Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 s - in com.shopassist.rag.catalog.ProductCatalogTest
